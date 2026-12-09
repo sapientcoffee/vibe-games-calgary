@@ -1,0 +1,42 @@
+@import "tailwindcss";
+@import "./styles/themes/alberta-direct.css";
+
+@layer base {
+  html {
+    font-size: 16px;
+  }
+
+  body {
+    font-size: 15px;
+  }
+}
+
+/* Print isolation for Pre-Populated Printable Paper Form modal */
+@media print {
+  body.printing-paper-form * {
+    visibility: hidden !important;
+  }
+
+  body.printing-paper-form #printable-paper-form-sheet,
+  body.printing-paper-form #printable-paper-form-sheet * {
+    visibility: visible !important;
+  }
+
+  body.printing-paper-form #printable-paper-form-sheet {
+    position: fixed !important;
+    inset: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 20px !important;
+    background: #ffffff !important;
+    color: #000000 !important;
+    border: none !important;
+    box-shadow: none !important;
+    overflow: visible !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+}

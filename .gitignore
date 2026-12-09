@@ -1,0 +1,15 @@
+.env
+.env.local
+backend/.env
+alberta-direct/.env
+.vibe-stage.json
+.vibe-preview.json
+.vibe-plan-checkpoint.json
+.vibe-preview/
+frontend/.vibe-preview-dist/
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+.venv/
+__pycache__/
+*.pyc

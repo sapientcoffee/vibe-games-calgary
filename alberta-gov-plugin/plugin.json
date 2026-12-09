@@ -1,0 +1,7 @@
+{
+  "name": "alberta-direct",
+  "displayName": "Alberta Direct",
+  "version": "1.0.0",
+  "description": "Government of Alberta citizen workflow assistant with live dependency flow, verified profile sharing, and explicit citizen approval.",
+  "logo": "assets/logo.svg"
+}

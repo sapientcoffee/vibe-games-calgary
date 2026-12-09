@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1060" width="820" height="1060" role="img" aria-labelledby="erReportTitle erReportDesc">
+  <title id="erReportTitle">Royal Alexandra Hospital Emergency Department Medical Report</title>
+  <desc id="erReportDesc">Emergency Department discharge and medical report for Dev Patel dated December 2, 2026, documenting lower back and right shoulder workplace injury.</desc>
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- Paper background -->
+  <rect x="0" y="0" width="820" height="1060" fill="#ffffff" />
+  <rect x="20" y="20" width="780" height="1020" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" />
+
+  <!-- Subtle diagonal prototype watermark -->
+  <g opacity="0.06" transform="translate(410 540) rotate(-32)">
+    <text x="0" y="0" text-anchor="middle" class="sans" font-size="52" font-weight="800" fill="#003366" letter-spacing="6">SAMPLE PROTOTYPE RECORD</text>
+  </g>
+
+  <!-- Hospital Header Band -->
+  <rect x="20" y="20" width="780" height="104" rx="6" fill="#003366" />
+  <rect x="20" y="114" width="780" height="10" fill="#0070c4" />
+
+  <!-- Medical cross emblem -->
+  <rect x="46" y="42" width="52" height="52" rx="8" fill="#ffffff" />
+  <rect x="66" y="51" width="12" height="34" rx="2" fill="#0070c4" />
+  <rect x="55" y="62" width="34" height="12" rx="2" fill="#0070c4" />
+
+  <text x="114" y="62" class="sans" font-size="21" font-weight="700" fill="#ffffff">Royal Alexandra Hospital</text>
+  <text x="114" y="84" class="sans" font-size="13" font-weight="500" fill="#dbeafe">Emergency Department  •  10240 Kingsway NW, Edmonton, AB T5H 3V9</text>
+  <text x="114" y="102" class="sans" font-size="11" fill="#bfdbfe">Alberta Health Services  •  Workplace Injury Clinical Discharge Summary</text>
+
+  <!-- Document Stamp Badge -->
+  <rect x="594" y="42" width="182" height="54" rx="6" fill="#0f4c81" stroke="#60a5fa" stroke-width="1.5" />
+  <text x="685" y="64" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#bfdbfe">VISIT RECORD ID</text>
+  <text x="685" y="84" text-anchor="middle" class="mono" font-size="15" font-weight="700" fill="#ffffff">RAH-ED-2026-88412</text>
+
+  <!-- Section 1: Patient & Visit Timestamps -->
+  <text x="46" y="160" class="sans" font-size="13" font-weight="700" fill="#003366" letter-spacing="0.8">1. PATIENT &amp; EMERGENCY DEPARTMENT VISIT TIMESTAMPS</text>
+  <line x1="46" y1="168" x2="774" y2="168" stroke="#cbd5e1" stroke-width="1.5" />
+
+  <!-- Info Grid Box -->
+  <rect x="46" y="180" width="728" height="132" rx="6" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5" />
+  <line x1="410" y1="180" x2="410" y2="312" stroke="#e2e8f0" stroke-width="1.5" />
+  <line x1="46" y1="224" x2="774" y2="224" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="46" y1="268" x2="774" y2="268" stroke="#e2e8f0" stroke-width="1" />
+
+  <!-- Row 1 -->
+  <text x="60" y="198" class="sans" font-size="10.5" font-weight="600" fill="#64748b">PATIENT FULL NAME</text>
+  <text x="60" y="215" class="sans" font-size="14" font-weight="700" fill="#0f172a">Dev Patel (Age 41)</text>
+  <text x="424" y="198" class="sans" font-size="10.5" font-weight="600" fill="#64748b">ALBERTA HEALTH CARE INSURANCE PLAN</text>
+  <text x="424" y="215" class="mono" font-size="14" font-weight="700" fill="#0f172a">*****-4821 (Verified)</text>
+
+  <!-- Row 2 -->
+  <text x="60" y="242" class="sans" font-size="10.5" font-weight="600" fill="#64748b">EMERGENCY DEPARTMENT ARRIVAL</text>
+  <text x="60" y="259" class="mono" font-size="13.5" font-weight="700" fill="#003366">Tue, Dec 2, 2026  •  11:08 AM MST</text>
+  <text x="424" y="242" class="sans" font-size="10.5" font-weight="600" fill="#64748b">EMERGENCY DEPARTMENT DISCHARGE</text>
+  <text x="424" y="259" class="mono" font-size="13.5" font-weight="700" fill="#003366">Tue, Dec 2, 2026  •  02:42 PM MST</text>
+
+  <!-- Row 3 -->
+  <text x="60" y="286" class="sans" font-size="10.5" font-weight="600" fill="#64748b">TRIAGE LEVEL / CAUSE</text>
+  <text x="60" y="303" class="sans" font-size="13" font-weight="600" fill="#0f172a">CTAS Level 3  •  Workplace Injury (Job Site)</text>
+  <text x="424" y="286" class="sans" font-size="10.5" font-weight="600" fill="#64748b">ATTENDING EMERGENCY PHYSICIAN</text>
+  <text x="424" y="303" class="sans" font-size="13" font-weight="600" fill="#0f172a">Dr. Nadia Okafor, MD, CCFP(EM)</text>
+
+  <!-- Section 2: Chief Complaint & Mechanism of Injury -->
+  <text x="46" y="348" class="sans" font-size="13" font-weight="700" fill="#003366" letter-spacing="0.8">2. INCIDENT &amp; CLINICAL PRESENTATION</text>
+  <line x1="46" y1="356" x2="774" y2="356" stroke="#cbd5e1" stroke-width="1.5" />
+
+  <text x="46" y="380" class="sans" font-size="13" fill="#1e293b">Patient presented at 11:08 AM MST following an acute lifting and torque injury at a commercial</text>
+  <text x="46" y="400" class="sans" font-size="13" fill="#1e293b">structural steel job site in downtown Edmonton (reported incident time: 10:15 AM MST). Patient</text>
+  <text x="46" y="420" class="sans" font-size="13" fill="#1e293b">reports sharp lower lumbar pain radiating to right flank and restricted right shoulder abduction.</text>
+
+  <!-- Vitals Row -->
+  <rect x="46" y="438" width="728" height="58" rx="6" fill="#f0f9ff" stroke="#bae6fd" stroke-width="1.2" />
+  <text x="64" y="458" class="sans" font-size="10.5" font-weight="700" fill="#0369a1">TRIAGE VITALS (11:14 AM MST)</text>
+  <text x="64" y="481" class="mono" font-size="12.5" font-weight="600" fill="#0f172a">BP: 132/84 mmHg    HR: 88 bpm    SpO2: 99% RA    Temp: 36.8°C    Pain Score: 7/10</text>
+
+  <!-- Section 3: Assessment & Imaging -->
+  <text x="46" y="534" class="sans" font-size="13" font-weight="700" fill="#003366" letter-spacing="0.8">3. DIAGNOSTIC FINDINGS &amp; ASSESSMENT</text>
+  <line x1="46" y1="542" x2="774" y2="542" stroke="#cbd5e1" stroke-width="1.5" />
+
+  <rect x="46" y="556" width="728" height="122" rx="6" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" />
+  <circle cx="66" cy="580" r="4" fill="#0070c4" />
+  <text x="80" y="584" class="sans" font-size="13" font-weight="700" fill="#0f172a">Primary Diagnosis:</text>
+  <text x="206" y="584" class="sans" font-size="13" fill="#1e293b">Acute lumbar myofascial strain (L4-L5) and right rotator cuff sprain.</text>
+
+  <circle cx="66" cy="612" r="4" fill="#0070c4" />
+  <text x="80" y="616" class="sans" font-size="13" font-weight="700" fill="#0f172a">Radiology (X-Ray):</text>
+  <text x="206" y="616" class="sans" font-size="13" fill="#1e293b">Lumbar spine &amp; right shoulder AP/lateral views show no acute fracture or dislocation.</text>
+
+  <circle cx="66" cy="644" r="4" fill="#0070c4" />
+  <text x="80" y="648" class="sans" font-size="13" font-weight="700" fill="#0f172a">Neurological Exam:</text>
+  <text x="206" y="648" class="sans" font-size="13" fill="#1e293b">Bilateral lower extremity strength and sensation intact; no red-flag cauda equina signs.</text>
+
+  <!-- Section 4: Discharge Plan & Work Restrictions -->
+  <text x="46" y="714" class="sans" font-size="13" font-weight="700" fill="#003366" letter-spacing="0.8">4. DISCHARGE INSTRUCTIONS &amp; WORK RESTRICTIONS</text>
+  <line x1="46" y1="722" x2="774" y2="722" stroke="#cbd5e1" stroke-width="1.5" />
+
+  <rect x="46" y="736" width="728" height="132" rx="6" fill="#fefce8" stroke="#fde047" stroke-width="1.5" />
+  <text x="64" y="762" class="sans" font-size="13" font-weight="700" fill="#854d0e">Immediate Work Restrictions (Effective Dec 2, 2026):</text>
+  <text x="64" y="786" class="sans" font-size="13" fill="#1e293b">•  No heavy lifting (&gt; 5 kg), overhead beam work, or ladder climbing until cleared by clinic.</text>
+  <text x="64" y="809" class="sans" font-size="13" fill="#1e293b">•  Follow up within 48 hours at an Edmonton Occupational Injury Service clinic for Form C050.</text>
+  <text x="64" y="832" class="sans" font-size="13" fill="#1e293b">•  Begin guided outpatient physiotherapy; return to Emergency Department if numbness develops.</text>
+  <text x="64" y="854" class="sans" font-size="12" font-weight="600" fill="#854d0e">Workplace Injury Flag: Logged for Workers' Compensation Board of Alberta coordination.</text>
+
+  <!-- Section 5: Electronic Verification & Signature -->
+  <rect x="46" y="896" width="728" height="106" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="64" y="922" class="sans" font-size="11" font-weight="700" fill="#475569">ELECTRONICALLY SIGNED &amp; VERIFIED</text>
+  <text x="64" y="950" class="sans" font-size="18" font-weight="700" font-style="italic" fill="#003366">Dr. Nadia Okafor, MD, CCFP(EM)</text>
+  <text x="64" y="972" class="sans" font-size="12" fill="#475569">Attending Physician, Royal Alexandra Hospital Emergency Department</text>
+  <text x="64" y="990" class="mono" font-size="11" fill="#64748b">Signed: 2026-12-02 14:38:19 MST  •  Alberta Netcare Sync ID: NC-RAH-88412</text>
+
+  <!-- Verified Stamp -->
+  <rect x="576" y="918" width="178" height="62" rx="6" fill="#ecfdf5" stroke="#10b981" stroke-width="2" />
+  <text x="665" y="944" text-anchor="middle" class="sans" font-size="12" font-weight="800" fill="#047857">VERIFIED RECORD</text>
+  <text x="665" y="964" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#065f46">2026-12-02 14:42 MST</text>
+</svg>
